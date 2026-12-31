@@ -8,3 +8,4 @@ and remediation.
 |---|---------|----------|--------|
 | 07 | [Bonus Payload — XSS with external content](07-bonus-payload.md) | Medium | Solved 31 Dec 2026 |
 | 13 | [Exposed Credentials — hardcoded test account](13-exposed-credentials.md) | High | Solved 31 Dec 2026 |
+| 14 | [Login Admin — SQL injection authentication bypass](14-login-admin.md) | Critical | Solved 31 Dec 2026 |

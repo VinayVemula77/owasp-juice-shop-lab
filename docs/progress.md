@@ -1,7 +1,7 @@
 # Challenge Progress
 
 Total Juice Shop challenges: 192
-Solved and documented: 13 / 192
+Solved and documented: 14 / 192
 
 The Score Board inside the container resets when the container is
 recreated. This file is the permanent progress record: every solved
@@ -22,6 +22,7 @@ challenge gets a row here and a finding file in `findings/`.
 | 11 | Web3 Sandbox | 1 star | 31 Dec 2026 | [findings/star-1/11-web3-sandbox.md](../findings/star-1/11-web3-sandbox.md) |
 | 12 | Zero Stars | 1 star | 31 Dec 2026 | [findings/star-1/12-zero-stars.md](../findings/star-1/12-zero-stars.md) |
 | 13 | Exposed Credentials | 2 stars | 31 Dec 2026 | [findings/star-2/13-exposed-credentials.md](../findings/star-2/13-exposed-credentials.md) |
+| 14 | Login Admin | 2 stars | 31 Dec 2026 | [findings/star-2/14-login-admin.md](../findings/star-2/14-login-admin.md) |
 
 ## Plan
 
