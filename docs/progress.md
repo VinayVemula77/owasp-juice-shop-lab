@@ -1,0 +1,22 @@
+# Challenge Progress
+
+Total Juice Shop challenges: 192
+Solved and documented: 1 / 192
+
+The Score Board inside the container resets when the container is
+recreated. This file is the permanent progress record: every solved
+challenge gets a row here and a finding file in `findings/`.
+
+| # | Challenge | Difficulty | Date solved | Finding |
+|---|-----------|------------|-------------|---------|
+| 1 | Score Board | 1 star | 31 Dec 2026 | [findings/01-score-board.md](../findings/01-score-board.md) |
+
+## Plan
+
+1. Finish the 1-star challenges first.
+2. Then 2-star, then 3-star challenges.
+3. Document every solved challenge in `findings/` with evidence,
+   impact, and remediation before moving to the next one.
+4. Some challenges need extra setup (for example Web3 or LLM/chatbot
+   challenges) and are done later, if at all. Quality of
+   documentation matters more than reaching 192 quickly.
