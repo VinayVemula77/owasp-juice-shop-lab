@@ -11,3 +11,4 @@ and remediation.
 | 14 | [Login Admin — SQL injection authentication bypass](14-login-admin.md) | Critical | Solved 31 Dec 2026 |
 | 15 | [Admin Section — hidden administration route](15-admin-section.md) | High | Solved 31 Dec 2026 |
 | 16 | [Password Strength — weak administrator password](16-password-strength.md) | High | Solved 31 Dec 2026 |
+| 17 | [View Basket — IDOR](17-view-basket.md) | High | Solved 31 Dec 2026 |
