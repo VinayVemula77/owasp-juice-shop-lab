@@ -1,7 +1,7 @@
 # Challenge Progress
 
 Total Juice Shop challenges: 192
-Solved and documented: 10 / 192
+Solved and documented: 11 / 192
 
 The Score Board inside the container resets when the container is
 recreated. This file is the permanent progress record: every solved
@@ -19,6 +19,7 @@ challenge gets a row here and a finding file in `findings/`.
 | 8 | Missing Encoding | 1 star | 31 Dec 2026 | [findings/star-1/08-missing-encoding.md](../findings/star-1/08-missing-encoding.md) |
 | 9 | Outdated Allowlist | 1 star | 31 Dec 2026 | [findings/star-1/09-outdated-allowlist.md](../findings/star-1/09-outdated-allowlist.md) |
 | 10 | Repetitive Registration | 1 star | 31 Dec 2026 | [findings/star-1/10-repetitive-registration.md](../findings/star-1/10-repetitive-registration.md) |
+| 11 | Web3 Sandbox | 1 star | 31 Dec 2026 | [findings/star-1/11-web3-sandbox.md](../findings/star-1/11-web3-sandbox.md) |
 
 ## Plan
 
