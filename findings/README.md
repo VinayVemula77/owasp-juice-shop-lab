@@ -7,3 +7,4 @@ remediation.
 | # | Finding | Severity | Status |
 |---|---------|----------|--------|
 | 01 | [Score Board — hidden route discovery](01-score-board.md) | Info | Solved 31 Dec 2026 |
+| 02 | [Privacy Policy — application exploration](02-privacy-policy.md) | Info | Solved 31 Dec 2026 |
