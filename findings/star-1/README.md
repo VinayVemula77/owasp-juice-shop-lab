@@ -16,3 +16,4 @@ impact, and remediation.
 | 09 | [Outdated Allowlist — unvalidated redirect](09-outdated-allowlist.md) | Low | Solved 31 Dec 2026 |
 | 10 | [Repetitive Registration — client-side validation bypass](10-repetitive-registration.md) | Low | Solved 31 Dec 2026 |
 | 11 | [Web3 Sandbox — hidden functionality](11-web3-sandbox.md) | Low | Solved 31 Dec 2026 |
+| 12 | [Zero Stars — missing server-side range validation](12-zero-stars.md) | Low | Solved 31 Dec 2026 |
