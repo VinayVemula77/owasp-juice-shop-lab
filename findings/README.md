@@ -6,4 +6,4 @@ remediation.
 
 | # | Finding | Severity | Status |
 |---|---------|----------|--------|
-| - | No findings documented yet | - | - |
+| 01 | [Score Board — hidden route discovery](01-score-board.md) | Info | Solved 31 Dec 2026 |
