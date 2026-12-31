@@ -1,7 +1,7 @@
 # Challenge Progress
 
 Total Juice Shop challenges: 192
-Solved and documented: 4 / 192
+Solved and documented: 5 / 192
 
 The Score Board inside the container resets when the container is
 recreated. This file is the permanent progress record: every solved
@@ -13,6 +13,7 @@ challenge gets a row here and a finding file in `findings/`.
 | 2 | Privacy Policy | 1 star | 31 Dec 2026 | [findings/star-1/02-privacy-policy.md](../findings/star-1/02-privacy-policy.md) |
 | 3 | Exposed Metrics | 1 star | 31 Dec 2026 | [findings/star-1/03-exposed-metrics.md](../findings/star-1/03-exposed-metrics.md) |
 | 4 | Mass Dispel | 1 star | 31 Dec 2026 | [findings/star-1/04-mass-dispel.md](../findings/star-1/04-mass-dispel.md) |
+| 5 | Confidential Document | 1 star | 31 Dec 2026 | [findings/star-1/05-confidential-document.md](../findings/star-1/05-confidential-document.md) |
 
 ## Plan
 
