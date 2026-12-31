@@ -7,3 +7,4 @@ and remediation.
 | # | Finding | Severity | Status |
 |---|---------|----------|--------|
 | 07 | [Bonus Payload — XSS with external content](07-bonus-payload.md) | Medium | Solved 31 Dec 2026 |
+| 13 | [Exposed Credentials — hardcoded test account](13-exposed-credentials.md) | High | Solved 31 Dec 2026 |
