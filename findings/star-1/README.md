@@ -11,3 +11,4 @@ impact, and remediation.
 | 03 | [Exposed Metrics — Prometheus endpoint](03-exposed-metrics.md) | Low | Solved 31 Dec 2026 |
 | 04 | [Mass Dispel — bulk notification dismissal](04-mass-dispel.md) | Info | Solved 31 Dec 2026 |
 | 05 | [Confidential Document — exposed file directory](05-confidential-document.md) | Medium | Solved 31 Dec 2026 |
+| 06 | [DOM XSS — search field](06-dom-xss.md) | Medium | Solved 31 Dec 2026 |
