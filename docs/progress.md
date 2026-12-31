@@ -1,7 +1,7 @@
 # Challenge Progress
 
 Total Juice Shop challenges: 192
-Solved and documented: 7 / 192
+Solved and documented: 8 / 192
 
 The Score Board inside the container resets when the container is
 recreated. This file is the permanent progress record: every solved
@@ -16,6 +16,7 @@ challenge gets a row here and a finding file in `findings/`.
 | 5 | Confidential Document | 1 star | 31 Dec 2026 | [findings/star-1/05-confidential-document.md](../findings/star-1/05-confidential-document.md) |
 | 6 | DOM XSS | 1 star | 31 Dec 2026 | [findings/star-1/06-dom-xss.md](../findings/star-1/06-dom-xss.md) |
 | 7 | Bonus Payload | 2 stars | 31 Dec 2026 | [findings/star-2/07-bonus-payload.md](../findings/star-2/07-bonus-payload.md) |
+| 8 | Missing Encoding | 1 star | 31 Dec 2026 | [findings/star-1/08-missing-encoding.md](../findings/star-1/08-missing-encoding.md) |
 
 ## Plan
 

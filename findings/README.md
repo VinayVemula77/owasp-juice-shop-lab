@@ -6,7 +6,7 @@ how it was found manually, evidence, impact, and remediation.
 
 | Folder | Difficulty | Solved |
 |--------|------------|--------|
-| [star-1/](star-1/README.md) | 1 star (beginner) | 6 |
+| [star-1/](star-1/README.md) | 1 star (beginner) | 7 |
 | [star-2/](star-2/README.md) | 2 stars | 1 |
 | star-3/ | 3 stars | 0 |
 | star-4/ | 4 stars | 0 |
