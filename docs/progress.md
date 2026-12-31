@@ -9,10 +9,10 @@ challenge gets a row here and a finding file in `findings/`.
 
 | # | Challenge | Difficulty | Date solved | Finding |
 |---|-----------|------------|-------------|---------|
-| 1 | Score Board | 1 star | 31 Dec 2026 | [findings/01-score-board.md](../findings/01-score-board.md) |
-| 2 | Privacy Policy | 1 star | 31 Dec 2026 | [findings/02-privacy-policy.md](../findings/02-privacy-policy.md) |
-| 3 | Exposed Metrics | 1 star | 31 Dec 2026 | [findings/03-exposed-metrics.md](../findings/03-exposed-metrics.md) |
-| 4 | Mass Dispel | 1 star | 31 Dec 2026 | [findings/04-mass-dispel.md](../findings/04-mass-dispel.md) |
+| 1 | Score Board | 1 star | 31 Dec 2026 | [findings/star-1/01-score-board.md](../findings/star-1/01-score-board.md) |
+| 2 | Privacy Policy | 1 star | 31 Dec 2026 | [findings/star-1/02-privacy-policy.md](../findings/star-1/02-privacy-policy.md) |
+| 3 | Exposed Metrics | 1 star | 31 Dec 2026 | [findings/star-1/03-exposed-metrics.md](../findings/star-1/03-exposed-metrics.md) |
+| 4 | Mass Dispel | 1 star | 31 Dec 2026 | [findings/star-1/04-mass-dispel.md](../findings/star-1/04-mass-dispel.md) |
 
 ## Plan
 
