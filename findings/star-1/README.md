@@ -14,3 +14,4 @@ impact, and remediation.
 | 06 | [DOM XSS — search field](06-dom-xss.md) | Medium | Solved 31 Dec 2026 |
 | 08 | [Missing Encoding — URL encoding](08-missing-encoding.md) | Low | Solved 31 Dec 2026 |
 | 09 | [Outdated Allowlist — unvalidated redirect](09-outdated-allowlist.md) | Low | Solved 31 Dec 2026 |
+| 10 | [Repetitive Registration — client-side validation bypass](10-repetitive-registration.md) | Low | Solved 31 Dec 2026 |
