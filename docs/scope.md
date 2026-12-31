@@ -4,14 +4,12 @@
 
 - OWASP Juice Shop container (`juice-shop`) running locally in Docker
 - Manual access: http://127.0.0.1:3000
-- Agent access (Decepticon sandbox on `juice-lab-net`):
-  http://juice-shop:3000
 - Owner: Vinay Vemula (local lab on own Kali machine)
 
 ## Allowed
 
-- Reconnaissance, vulnerability scanning, and exploitation attempts
-  against the Juice Shop container only
+- Manual reconnaissance, vulnerability scanning, and exploitation
+  attempts against the Juice Shop container only
 - Solving Juice Shop scoreboard challenges
 - Documenting findings with evidence in this repository
 
